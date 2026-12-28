@@ -1,0 +1,13 @@
+import { defineConfig } from "vite";
+
+export default defineConfig({
+  base: "/kapal-samudra/",
+  server: {
+    host: "127.0.0.1",
+    port: 4173,
+  },
+  build: {
+    target: "es2022",
+    outDir: "dist",
+  },
+});

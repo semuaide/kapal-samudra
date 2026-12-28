@@ -1,0 +1,682 @@
+[
+  {
+    "id": 1,
+    "title": "Endurance",
+    "author": "Alfred Lansing",
+    "year": 1959,
+    "genre": "Sejarah Eksplorasi",
+    "summary": "Kisah nyata luar biasa ekspedisi Antarktika Ernest Shackleton tahun 1914 saat kapalnya remuk terjepit es dan seluruh 28 awaknya berjuang pulang hidup-hidup.",
+    "chapters": [
+      {
+        "title": "Panggilan Benua Putih",
+        "text": "Pada Agustus 1914, Ernest Shackleton berlayar membawa kapal kayu Endurance menuju Laut Weddell demi melintasi Antarktika dari satu samudra ke samudra lain. Ia memilih kru bukan hanya karena kekuatan fisik, melainkan ketahanan mental menghadapi dingin ekstrem dan isolasi panjang."
+      },
+      {
+        "title": "Terpenjara di Lautan Es",
+        "text": "Belum sempat mencapai daratan, lautan es menutup rapat di sekeliling lambung kapal seperti rahang besi. Selama berbulan-bulan, para pelaut mengubah kapal beku menjadi rumah terapung sambil menjaga rutinitas, musik, dan semangat kebersamaan di tengah kegelapan kutub."
+      },
+      {
+        "title": "Runtuhnya Lambung Kayu",
+        "text": "Tekanan gunung es akhirnya mematahkan tulang kayu Endurance pada Oktober 1915. Shackleton memerintahkan evakuasi ke atas lempeng es terapung, menyelamatkan sekoci, ransum, serta alat navigasi sebelum kapal kebanggaan mereka tenggelam perlahan ke dasar laut."
+      },
+      {
+        "title": "Pelayaran Sekoci ke Pulau Gajah",
+        "text": "Saat es mulai mencair dan terbelah, kru meluncurkan tiga sekoci kecil menerjang ombak Antarktika yang membeku. Setelah tujuh hari penuh badai, hipotermia, dan kehausan, mereka mendarat di Pulau Gajah—daratan tandus pertama yang mereka injak dalam hampir lima ratus hari."
+      },
+      {
+        "title": "Menyeberangi Samudra Paling Ganas",
+        "text": "Menyadari tidak ada kapal yang melintas di Pulau Gajah, Shackleton dan lima awak terpilih berlayar sejauh 1.300 kilometer dengan sekoci James Caird menuju Georgia Selatan. Navigator Frank Worsley mengandalkan sekstan di tengah gelombang setinggi gedung untuk menjaga arah."
+      },
+      {
+        "title": "Kepemimpinan Tanpa Korban Jiwa",
+        "text": "Setelah mendaki pegunungan es Georgia Selatan yang belum terpetakan, Shackleton mencapai stasiun penangkapan paus dan segera memimpin misi penyelamatan. Keajaiban sejarah tercipta: seluruh 28 awak Endurance kembali dengan selamat tanpa satu pun korban jiwa."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "The Wager",
+    "author": "David Grann",
+    "year": 2023,
+    "genre": "Sejarah Maritim",
+    "summary": "Tragedi kapal perang Inggris HMS Wager pada abad ke-18 yang karam di Patagonia, memicu pemberontakan, perjuangan bertahan hidup, dan persidangan demi menguasai narasi kebenaran.",
+    "chapters": [
+      {
+        "title": "Misi Rahasia Pemburu Galiung",
+        "text": "Pada 1740, armada Inggris berlayar memburu galiung perak Spanyol melintasi Tanjung Horn yang terkenal kejam. HMS Wager adalah kapal bekas dagang yang diubah menjadi kapal perang, penuh awak paksaan dan perwira muda yang berambisi meraih kehormatan."
+      },
+      {
+        "title": "Badai di Ujung Dunia",
+        "text": "Ombak raksasa, badai salju, dan wabah skorbut melumpuhkan kru sebelum mencapai Pasifik. Terpisah dari armada utama, Wager akhirnya menghantam karang tajam di pesisir terpencil Patagonia Selatan dan terdampar di pulau sunyi yang dingin."
+      },
+      {
+        "title": "Retaknya Disiplin Angkatan Laut",
+        "text": "Di pulau tandus bernama Pulau Wager, kelaparan dan keputusasaan menggerogoti hierarki militer. Kapten David Cheap bersikeras menegakkan hukum angkatan laut, sementara juru tembak John Bulkeley membangun aliansi awak yang menuntut hak menentukan nasib sendiri."
+      },
+      {
+        "title": "Pemberontakan dan Dua Haluan",
+        "text": "Penembakan seorang perwira muda memicu pecahnya kru menjadi dua faksi besar. Faksi Bulkeley merombak sekoci besar dan berlayar menembus Selat Magellan ke Brasil, sedangkan Kapten Cheap dan segelintir loyalis tetap tinggal mencari rute ke utara."
+      },
+      {
+        "title": "Bertahan dengan Bantuan Suku Kawésqar",
+        "text": "Tanpa pengetahuan lokal, sebagian penyintas Inggris hampir pasti musnah. Suku bahari Kawésqar sempat menunjukkan cara mengumpulkan kerang dan bertahan di perairan dingin, sebelum kesalahpahaman dan arogansi kolonial menghancurkan relasi yang rapuh tersebut."
+      },
+      {
+        "title": "Pengadilan Narasi Kekaisaran",
+        "text": "Ketika dua kelompok penyintas secara mengejutkan kembali ke Inggris dengan kisah saling bertolak belakang, publik gempar. Pengadilan militer akhirnya lebih memilih menjaga wibawa kekaisaran daripada membongkar kebenaran pahit di balik petualangan maritim itu."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "In the Heart of the Sea",
+    "author": "Nathaniel Philbrick",
+    "year": 2000,
+    "genre": "Sejarah Maritim",
+    "summary": "Tragedi nyata kapal pemburu paus Essex tahun 1820 yang ditabrak paus sperma raksasa di tengah Samudra Pasifik—kisah yang menginspirasi lahirnya Moby-Dick.",
+    "chapters": [
+      {
+        "title": "Pulau Nantucket dan Industri Minyak Paus",
+        "text": "Pada awal abad ke-19, Nantucket adalah pusat perburuan paus dunia yang memasok minyak lampu bagi kota-kota besar. Dari pelabuhan inilah kapal Essex bertolak pada 1819 di bawah komando Kapten George Pollard dan mualim Owen Chase."
+      },
+      {
+        "title": "Berlayar Menuju Perairan Lepas",
+        "text": "Setelah mengelilingi Amerika Selatan dan singgah di Kepulauan Galapagos, Essex berlayar ribuan mil ke barat mencari kawanan paus sperma baru. Jauh dari daratan mana pun, kru mengandalkan pengalaman dan keberanian di atas perahu dayung kecil."
+      },
+      {
+        "title": "Serangan Sang Leviathan",
+        "text": "Pada 20 November 1820, seekor paus sperma jantan raksasa menabrak lambung Essex dengan kekuatan menghancurkan, lalu kembali menghantam untuk kedua kalinya. Dalam hitungan menit, kapal sepanjang 27 meter itu terbalik dan karam di tengah samudra."
+      },
+      {
+        "title": "Keputusan Fatal di Atas Peta",
+        "text": "Dua puluh awak terbagi ke dalam tiga perahu paus kecil dengan persediaan roti keras dan air tawar terbatas. Karena takut akan desas-desus suku kanibal di kepulauan Pasifik terdekat, mereka justru memilih rute jauh ribuan mil menuju Amerika Selatan."
+      },
+      {
+        "title": "Sembilan Puluh Hari di Bawah Matahari",
+        "text": "Terik matahari khatulistiwa, badai mendadak, dan kehausan ekstrem menguras akal sehat para pelaut. Ketika makanan habis total dan rekan satu per satu gugur, para penyintas dihadapkan pada dilema moral paling mengerikan sepanjang sejarah pelayaran."
+      },
+      {
+        "title": "Warisan Tragedi dan Kelahiran Legenda",
+        "text": "Hanya delapan orang yang berhasil diselamatkan setelah lebih dari tiga bulan terombang-ambing di laut. Catatan Owen Chase dan kisah penyintas muda Thomas Nickerson kelak dibaca Herman Melville dan menjelma menjadi sastra laut paling terkenal di dunia."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Treasure Island",
+    "author": "Robert Louis Stevenson",
+    "year": 1883,
+    "genre": "Petualangan Klasik",
+    "summary": "Novel bajak laut paling ikonik sepanjang masa tentang bocah muda Jim Hawkins, peta harta karun Kapten Flint, dan karakter karismatik nan licik Long John Silver.",
+    "chapters": [
+      {
+        "title": "Tamu Misterius di Admiral Benbow",
+        "text": "Kehidupan tenang Jim Hawkins di penginapan pesisir berubah drastis sejak kedatangan pelaut tua bertato bernama Billy Bones. Peti kayunya yang selalu dikunci menyimpan rahasia besar yang membuat para perompak kejam memburunya hingga ke pintu rumah."
+      },
+      {
+        "title": "Peta Harta Karun Kapten Flint",
+        "text": "Setelah Billy Bones tewas akibat ketakutan dan tekanan masa lalunya, Jim menemukan peta pulau terpencil dengan tanda silang merah. Bersama Dokter Livesey dan Tuan Trelawney, ia menyiapkan ekspedisi rahasia menaiki kapal Hispaniola."
+      },
+      {
+        "title": "Juru Masak Berkaki Satu",
+        "text": "Di pelabuhan Bristol, Trelawney merekrut awak kapal melalui rekomendasi Long John Silver, juru masak ramah berkaki satu yang ditemani burung beo Kapten Flint. Di balik senyum hangatnya, Silver sebenarnya adalah pemimpin komplotan bajak laut sejati."
+      },
+      {
+        "title": "Rahasia di Dalam Tong Apel",
+        "text": "Menjelang pulau tujuan, Jim bersembunyi di dalam tong apel dan tanpa sengaja mendengar rencana pemberontakan Silver. Informasi krusial itu menyelamatkan nyawa sang kapten dan para loyalis yang langsung menyusun benteng pertahanan di darat."
+      },
+      {
+        "title": "Benteng Kayu dan Pertapa Ben Gunn",
+        "text": "Di pulau berkabut yang penuh rawa, Jim bertemu Ben Gunn, mantan perompak yang ditinggalkan sendirian selama tiga tahun dan mengenal setiap jengkal gua di pulau itu. Sementara itu, baku tembak sengit pecah memperebutkan peta dan kapal."
+      },
+      {
+        "title": "Harta Karun dan Pelajaran Dewasa",
+        "text": "Melalui keberanian dan kecerdikan, Jim berhasil merebut kembali Hispaniola dan menggagalkan rencana para pemberontak. Saat peti emas berhasil dibawa pulang, Silver melarikan diri dengan sebagian koin, meninggalkan kenangan petualangan yang abadi di benak Jim."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Moby-Dick",
+    "author": "Herman Melville",
+    "year": 1851,
+    "genre": "Sastra Maritim",
+    "summary": "Epik samudra tentang obsesi Kapten Ahab memburu paus putih legendaris Moby Dick di atas kapal Pequod, diceritakan melalui mata pelaut muda bernama Ishmael.",
+    "chapters": [
+      {
+        "title": "Panggil Aku Ishmael",
+        "text": "Ketika gelisah menyelimuti daratan, Ishmael memilih kembali ke laut sebagai obat jiwa. Di pelabuhan New Bedford, ia bersahabat dengan Queequeg, penombak ulung dari Laut Selatan, sebelum keduanya mendaftar sebagai awak kapal pemburu paus Pequod."
+      },
+      {
+        "title": "Kapten Berkaki Gading",
+        "text": "Selama hari-hari awal pelayaran, Kapten Ahab bersembunyi di kabinnya. Ketika akhirnya tampil di geladak dengan kaki palsu dari rahang paus dan bekas luka petir di wajah, ia memaku koin emas di tiang utama sebagai hadiah bagi penemu Moby Dick."
+      },
+      {
+        "title": "Anatomi Laut dan Persaudaraan Kru",
+        "text": "Pequod berlayar bagaikan dunia mini yang menyatukan pelaut dari berbagai bangsa dan keyakinan. Melville merangkai kisah perburuan paus dengan renungan filosofis tentang alam, takdir, kerja sama awak, dan batas keberanian manusia di hadapan samudra."
+      },
+      {
+        "title": "Pertanda Buruk di Samudra Luas",
+        "text": "Kapal-kapal lain yang berpapasan di laut membawa kisah mengerikan tentang keganasan Moby Dick. Namun alih-alih surut, setiap peringatan justru membakar amarah Ahab hingga ia mengabaikan permohonan bantuan dari kapal lain demi mengejar dendamnya."
+      },
+      {
+        "title": "Tiga Hari Pengejaran Terakhir",
+        "text": "Saat punggung putih berkilau Moby Dick akhirnya muncul di cakrawala Pasifik, perburuan berubah menjadi duel kosmis selama tiga hari. Perahu-perahu hancur, tali tombak melilit penuh bahaya, namun Ahab menolak mundur meski mualim Starbuck memohon agar pulang."
+      },
+      {
+        "title": "Pusaran Air dan Saksi Tunggal",
+        "text": "Pada hari ketiga, paus putih raksasa menabrak langsung haluan Pequod hingga kapal tenggelam bersama Ahab yang terjerat tali tombaknya sendiri. Hanya Ishmael yang selamat mengapung di atas peti kayu Queequeg untuk menuturkan tragedi obsesi itu."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Guns, Germs, and Steel",
+    "author": "Jared Diamond",
+    "year": 1997,
+    "genre": "Sejarah Peradaban",
+    "summary": "Analisis besar tentang mengapa jalur navigasi, geografi benua, pertanian, dan teknologi pelayaran membentuk nasib berbeda bagi berbagai peradaban di seluruh dunia.",
+    "chapters": [
+      {
+        "title": "Pertanyaan Yali di Pantai Papua",
+        "text": "Semua berawal dari pertanyaan sederhana seorang tokoh lokal di Papua Nugini kepada Jared Diamond tentang mengapa beberapa bangsa mengembangkan kapal baja dan teknologi pelayaran lebih dulu. Diamond menelusuri jawabannya jauh melampaui asumsi rasial."
+      },
+      {
+        "title": "Sumbu Benua dan Persebaran Tanaman",
+        "text": "Orientasi timur-barat benua Eurasia memungkinkan tanaman pangan, ternak, dan inovasi teknologi menyebar cepat melintasi lintang iklim serupa. Sebaliknya, sumbu utara-selatan Amerika dan Afrika memperlambat pertukaran pengetahuan akibat perbedaan iklim tajam."
+      },
+      {
+        "title": "Domestikasi Hewan dan Kekebalan Alami",
+        "text": "Kedekatan manusia dengan hewan ternak besar tidak hanya memberi tenaga bajak dan transportasi, tetapi juga memicu evolusi penyakit menular. Masyarakat yang terbiasa hidup padat bersama ternak perlahan membangun kekebalan yang tidak dimiliki populasi terisolasi."
+      },
+      {
+        "title": "Lahirnya Tulisan, Peta, dan Negara",
+        "text": "Surplus pangan melahirkan kota padat, spesialisasi pengrajin, ahli metalurgi, pembuat kapal, serta sistem tulisan. Pengetahuan navigasi dan laporan ekspedisi kini bisa diwariskan lintas generasi dengan presisi tinggi, bukan sekadar ingatan lisan."
+      },
+      {
+        "title": "Pertemuan Dunia di Cajamarca",
+        "text": "Ketika penjelajah Spanyol mencapai Kekaisaran Inka dengan kapal samudra, pedang baja, kuda, dan peta tertulis, ketimpangan teknologi yang terbentuk selama ribuan tahun langsung menentukan jalannya sejarah hanya dalam hitungan jam."
+      },
+      {
+        "title": "Geografi Sebagai Panggung Sejarah",
+        "text": "Diamond menyimpulkan bahwa sejarah pelayaran global bukan kisah keunggulan bawaan suatu bangsa, melainkan hasil interaksi panjang antara garis pantai, pulau, arus laut, sumber daya domestikasi, dan kompetisi politik antarwilayah."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "title": "The Old Man and the Sea",
+    "author": "Ernest Hemingway",
+    "year": 1952,
+    "genre": "Sastra Maritim",
+    "summary": "Kisah puitis dan mendalam tentang Santiago, nelayan tua Kuba yang berlayar jauh ke Arus Teluk dan bertarung tiga hari melawan ikan marlin raksasa dengan martabat tak tergoyahkan.",
+    "chapters": [
+      {
+        "title": "Delapan Puluh Empat Hari Tanpa Tangkapan",
+        "text": "Santiago telah melaut delapan puluh empat hari berturut-turut tanpa membawa pulang seekor ikan pun. Meski banyak warga desa menganggapnya sial, bocah muda bernama Manolin tetap setia merawat dan mempercayai keahlian sang nelayan tua."
+      },
+      {
+        "title": "Berlayar Melampaui Batas Biasa",
+        "text": "Pada hari ke-85 sebelum fajar menyingsing, Santiago mendayung perahu kayunya jauh lebih ke tengah daripada nelayan lain. Ia membaca arah terbang burung laut dan warna biru tua Arus Teluk dengan kepekaan yang ditempa puluhan tahun."
+      },
+      {
+        "title": "Tarikan dari Kedalaman Biru",
+        "text": "Di kedalaman seratus depa, umpan sarden Santiago disambar oleh ikan marlin raksasa yang lebih panjang daripada perahunya sendiri. Alih-alih menyerah, marlin itu menarik perahu Santiago ke laut lepas dengan kekuatan tenang yang luar biasa."
+      },
+      {
+        "title": "Persaudaraan dengan Sang Lawan",
+        "text": "Sepanjang malam dan siang berikutnya, tangan Santiago terluka oleh senar pancing yang menegang. Di tengah rasa sakit dan kesendirian, ia tidak membenci ikan itu; ia justru mengagumi keberanian marlin tersebut dan memanggilnya saudara."
+      },
+      {
+        "title": "Serangan Hiu di Perjalanan Pulang",
+        "text": "Setelah berhasil menaklukkan marlin dan mengikatnya di lambung perahu, jejak darah memanggil kawanan hiu ganas. Santiago bertarung habis-habisan menggunakan tombak, dayung patah, dan kemudi demi mempertahankan hasil jerih payahnya."
+      },
+      {
+        "title": "Kerangka Raksasa dan Kemenangan Jiwa",
+        "text": "Ketika perahu akhirnya menyentuh pantai di kegelapan malam, hanya kerangka putih raksasa yang tersisa. Namun seluruh pelabuhan tercengang melihat ukuran tulang marlin itu, membuktikan bahwa manusia bisa dihancurkan, tetapi tidak pernah dikalahkan."
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Kon-Tiki",
+    "author": "Thor Heyerdahl",
+    "year": 1950,
+    "genre": "Ekspedisi Nyata",
+    "summary": "Petualangan nyata ilmuwan Norwegia Thor Heyerdahl dan lima rekannya menyeberangi Samudra Pasifik sejauh 8.000 kilometer hanya menggunakan rakit kayu balsa tradisional.",
+    "chapters": [
+      {
+        "title": "Teori yang Ditertawakan Akademisi",
+        "text": "Thor Heyerdahl yakin pelaut kuno dari Amerika Selatan mampu berlayar hingga Polinesia mengikuti angin pasat dan arus laut. Karena para pakar menyebut rakit kayu balsa akan hancur di tengah samudra, ia memutuskan membuktikannya sendiri."
+      },
+      {
+        "title": "Membangun Rakit dari Hutan Ekuador",
+        "text": "Tim ekspedisi menebang sembilan batang kayu balsa raksasa di pedalaman Ekuador lalu merakitnya di pelabuhan Callao, Peru, tanpa sebatang pun paku besi—hanya ikatan tali rami, layar persegi, dan gubuk bambu sederhana bernama Kon-Tiki."
+      },
+      {
+        "title": "Menyatu dengan Arus Humboldt",
+        "text": "Pada April 1947, rakit ditarik keluar pelabuhan dan dilepas ke pelukan Samudra Pasifik. Enam awak segera belajar bahwa papan kemudi kayu di sela-sela batang rakit jauh lebih efektif mengatur arah daripada yang diperkirakan teori modern."
+      },
+      {
+        "title": "Kehidupan di Permukaan Samudra",
+        "text": "Karena dek rakit berada sangat dekat dengan air, para kru menyaksikan keajaiban laut yang jarang terlihat dari kapal besar: ikan terbang mendarat di dek setiap pagi, hiu paus raksasa melintas di bawah rakit, dan plankton bercahaya di malam hari."
+      },
+      {
+        "title": "Badai Pasifik dan Ketangguhan Tali Rami",
+        "text": "Saat badai ganas menerjang, ombak tinggi menyapu dek sementara rakit berderit hebat. Ajaibnya, kayu balsa yang basah justru mengembang dan mengunci tali rami semakin erat, membuktikan kecerdasan teknik pelayaran purba."
+      },
+      {
+        "title": "Mendarat di Atol Raroia",
+        "text": "Setelah 101 hari mengarungi lebih dari 4.300 mil laut, Kon-Tiki menghantam karang terluar Atol Raroia di Kepulauan Tuamotu. Seluruh awak selamat, disambut hangat penduduk Polinesia, dan catatan perjalanan mereka menggemparkan dunia."
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "title": "The Lost City of Z",
+    "author": "David Grann",
+    "year": 2009,
+    "genre": "Biografi Penjelajah",
+    "summary": "Misteri hilangnya penjelajah legendaris Inggris Percy Fawcett di rimba Amazon tahun 1925 saat mencari kota kuno hilang bernama Z, serta penelusuran modern atas jejaknya.",
+    "chapters": [
+      {
+        "title": "Era Keemasan Para Penjelajah",
+        "text": "Pada awal abad ke-20, Royal Geographical Society masih memetakan titik-titik kosong di peta dunia. Kolonel Percy Fawcett dikenal sebagai penjelajah paling tangguh—selamat dari malaria, ular berbisa, dan sungai berarus deras di Amerika Selatan."
+      },
+      {
+        "title": "Naskah Kuno dan Obsesi Kota Z",
+        "text": "Saat memetakan perbatasan hutan hujan, Fawcett menemukan pecahan tembikar kuno dan membaca dokumen abad ke-18 tentang kota batu megah di pedalaman Brasil. Ia menamainya 'Z' dan yakin peradaban besar pernah berdiri di jantung Amazon."
+      },
+      {
+        "title": "Ekspedisi Terakhir Bersama Sang Putra",
+        "text": "Pada 1925, meski usia semakin senja, Fawcett berangkat untuk terakhir kalinya bersama putra sulungnya Jack dan sahabatnya Raleigh Rimell. Dari pos terdepan di Dead Horse Camp, ia mengirim surat terakhir kepada istrinya agar tidak perlu khawatir."
+      },
+      {
+        "title": "Hilang Ditelan Rimba Hijau",
+        "text": "Ketika berbulan-bulan berlalu tanpa kabar, dunia dilanda demam pencarian. Puluhan ekspedisi penyelamat, jurnalis, dan petualang menyusuri hutan yang sama; banyak di antaranya justru hilang atau tewas karena penyakit dan kejamnya rimba."
+      },
+      {
+        "title": "Menyusuri Jejak Seabad Kemudian",
+        "text": "Jurnalis David Grann memutuskan menelusuri sendiri wilayah Xingu yang dahulu dilalui Fawcett. Berbekal buku harian tua dan wawancara dengan suku setempat, ia mencoba memisahkan legenda romantis dari kenyataan lapangan."
+      },
+      {
+        "title": "Kebenaran Arkeologi di Balik Mitos",
+        "text": "Penemuan arkeologi modern akhirnya mengungkap bekas jaringan pemukiman besar, jalan lurus, parit pertahanan, dan tanah subur buatan di wilayah Xingu. Kota emas memang tak pernah ada, namun intuisi Fawcett tentang peradaban Amazon ternyata benar."
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Twenty Thousand Leagues Under the Sea",
+    "author": "Jules Verne",
+    "year": 1870,
+    "genre": "Fiksi Eksplorasi",
+    "summary": "Petualangan bawah laut legendaris Profesor Aronnax bersama Kapten Nemo yang misterius di atas kapal selam futuristik Nautilus melintasi seluruh samudra bumi.",
+    "chapters": [
+      {
+        "title": "Monster Laut yang Menggemparkan Dunia",
+        "text": "Pada 1866, kapal-kapal di berbagai samudra melaporkan penampakan makhluk raksasa bercahaya yang bergerak lebih cepat daripada kapal uap mana pun. Profesor Pierre Aronnax, asistennya Conseil, dan penombak Ned Land ikut dalam ekspedisi pemburuan."
+      },
+      {
+        "title": "Tawanan di Atas Nautilus",
+        "text": "Setelah kapal mereka ditabrak di malam hari, ketiganya terlempar ke laut dan terselamatkan di atas punggung logam raksasa—bukan monster, melainkan kapal selam bertenaga listrik bernama Nautilus ciptaan Kapten Nemo yang brilian sekaligus penuh rahasia."
+      },
+      {
+        "title": "Hutan Bawah Laut dan Karang Pasifik",
+        "text": "Dengan pakaian selam khusus, Aronnax diajak berjalan di dasar laut bagaikan penjelajah dunia baru. Ia menyaksikan hutan rumput laut raksasa, terumbu karang berkilauan, dan bangkai kapal bersejarah dari abad-abad lampau."
+      },
+      {
+        "title": "Harta Karun Teluk Vigo dan Atlantis",
+        "text": "Kapten Nemo memanfaatkan emas dari bangkai galiung Spanyol untuk mendanai perjuangan rakyat tertindas di daratan. Dalam perjalanan malam penuh misteri, ia juga memperlihatkan reruntuhan bawah laut yang disebutnya sebagai sisa-sisa Atlantis."
+      },
+      {
+        "title": "Menembus Es Kutub Selatan dan Cumi-Cumi Raksasa",
+        "text": "Nautilus menyelam di bawah lapisan es Antarktika hingga mencapai Kutub Selatan sebelum terjebak kekurangan oksigen. Tak lama berselang di perairan hangat, seluruh awak harus bertarung melawan kawanan cumi-cumi raksasa di permukaan laut."
+      },
+      {
+        "title": "Pusaran Maelstrom dan Pelarian",
+        "text": "Ketika amarah Nemo memuncak melawan kapal perang musuhnya, Aronnax menyadari sisi kelam sang kapten. Saat Nautilus terseret pusaran air Maelstrom di lepas pantai Norwegia, Aronnax, Conseil, dan Ned Land meloloskan diri dengan sekoci membawa kisah abadi."
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "title": "Over the Edge of the World",
+    "author": "Laurence Bergreen",
+    "year": 2003,
+    "genre": "Biografi Penjelajah",
+    "summary": "Kronik mendebarkan pelayaran keliling dunia pertama oleh Ferdinand Magellan tahun 1519—ekspedisi lima kapal yang membuktikan luasnya Samudra Pasifik.",
+    "chapters": [
+      {
+        "title": "Mimpi Menuju Kepulauan Rempah dari Barat",
+        "text": "Ditolak raja negerinya sendiri di Portugal, Ferdinand Magellan meyakinkan Raja Spanyol bahwa Kepulauan Rempah dapat dicapai dengan berlayar ke arah barat. Lima kapal kayu tua disiapkan dengan 260 awak dari berbagai bangsa Eropa."
+      },
+      {
+        "title": "Pemberontakan di Teluk San Julián",
+        "text": "Musim dingin Patagonia yang membeku memicu ketidakpercayaan para kapten Spanyol terhadap pemimpin Portugis mereka. Pemberontakan bersenjata pecah, namun Magellan meredamnya dengan ketegasan dingin demi menjaga misi tetap berjalan."
+      },
+      {
+        "title": "Labirin Selat Magellan",
+        "text": "Selama lebih dari sebulan, armada menyusuri teluk sempit bertebing es, arus pusaran, dan kabut tebal di ujung Amerika Selatan. Ketika akhirnya keluar ke lautan biru yang tenang, Magellan menamainya Mar Pacífico—Laut Damai."
+      },
+      {
+        "title": "Menyeberangi Kekosongan Pasifik",
+        "text": "Magellan salah menghitung keliling bumi; alih-alih tiga hari, penyeberangan Pasifik memakan waktu hampir empat bulan tanpa daratan. Awak kapal terpaksa memakan serbuk gergaji dan kulit tiang layar demi bertahan dari kelaparan dan skorbut."
+      },
+      {
+        "title": "Pertempuran Mactan di Filipina",
+        "text": "Setelah mencapai Kepulauan Filipina, Magellan terlibat konflik lokal demi membuktikan kekuatan sekutunya. Di perairan dangkal Pulau Mactan, keberanian yang melampaui perhitungan berakhir tragis saat sang penjelajah gugur diserang pasukan Lapulapu."
+      },
+      {
+        "title": "Kepulangan Kapal Victoria",
+        "text": "Dari lima kapal yang berangkat, hanya Victoria di bawah komando Juan Sebastián Elcano yang berhasil memuat cengkih dari Maluku dan melintasi Samudra Hindia. Hanya 18 awak yang kembali ke Spanyol tahun 1522, menuntaskan pelayaran keliling bumi pertama."
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "title": "Longitude",
+    "author": "Dava Sobel",
+    "year": 1995,
+    "genre": "Sejarah Maritim",
+    "summary": "Kisah jenius tukang kayu otodidak John Harrison pada abad ke-18 yang memecahkan teka-teki penentuan garis bujur di laut lepas demi menyelamatkan ribuan pelaut.",
+    "chapters": [
+      {
+        "title": "Tragedi Kepulauan Scilly",
+        "text": "Pada 1707, empat kapal perang Inggris hancur menabrak karang dalam kabut karena kesalahan menghitung garis bujur, menewaskan hampir dua ribu pelaut. Bencana ini mendorong Parlemen Inggris menawarkan hadiah besar bagi siapa pun yang mampu memecahkan masalah bujur."
+      },
+      {
+        "title": "Perang Astronom Melawan Jam",
+        "text": "Para ilmuwan terkemuka seperti Galileo dan Newton yakin jawabannya ada di langit melalui pergerakan bulan dan bintang. Namun awan badai dan dek kapal yang bergoyang membuat pengamatan astronomi amat sulit dilakukan pelaut biasa."
+      },
+      {
+        "title": "Tukang Kayu dari Yorkshire",
+        "text": "John Harrison, seorang pengrajin kayu tanpa gelar universitas, memilih jalur berbeda: menciptakan jam laut super akurat yang tahan guncangan, kelembapan garam, dan perubahan suhu ekstrem agar pelaut bisa membandingkan waktu lokal dengan waktu pelabuhan asal."
+      },
+      {
+        "title": "Tiga Dekade Eksperimen H1 hingga H3",
+        "text": "Selama lebih dari tiga puluh tahun, Harrison membangun mesin-mesin jam kuningan menakjubkan dengan sistem bebas pelumas dan kompensasi suhu. Setiap prototipe membawa terobosan mekanik baru, meski terus dipandang sebelah mata oleh komite astronom kerajaan."
+      },
+      {
+        "title": "Keajaiban Jam Saku H4",
+        "text": "Di usia lanjut, Harrison membuat terobosan mengejutkan: jam berukuran jam saku besar bernama H4. Saat diuji dalam pelayaran menuju Jamaika, H4 hanya meleset lima detik dalam 81 hari—jauh melampaui standar hadiah yang ditetapkan Parlemen."
+      },
+      {
+        "title": "Pengakuan yang Mengubah Navigasi Dunia",
+        "text": "Meski sempat dihambat birokrasi Dewan Bujur, dukungan Raja George III akhirnya memberi Harrison penghargaan layak. Kronometer laut ciptaannya membuka era pemetaan samudra akurat dan menyelamatkan jutaan nyawa pelaut di seluruh dunia."
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "title": "The Republic of Pirates",
+    "author": "Colin Woodard",
+    "year": 2007,
+    "genre": "Sejarah Maritim",
+    "summary": "Sejarah nyata Zaman Keemasan Bajak Laut di Karibia awal abad ke-18 saat Blackbeard, Sam Bellamy, dan Charles Vane mendirikan republik pelaut bebas di Nassau.",
+    "chapters": [
+      {
+        "title": "Pelaut Pengangguran Pasca Perang",
+        "text": "Berakhirnya Perang Suksesi Spanyol tahun 1713 membuat ribuan mantan pelaut angkatan laut dan privateer kehilangan pekerjaan. Upah kapal dagang merosot tajam dan disiplin brutal mendorong banyak pelaut berbalik mengibarkan bendera hitam."
+      },
+      {
+        "title": "Nassau: Ibu Kota Para Perompak",
+        "text": "Pelabuhan dangkal Nassau di Bahama yang tak terjangkau kapal perang besar berubah menjadi markas ratusan bajak laut. Di sana, mereka membentuk pemerintahan informal sendiri dengan aturan pembagian harta yang jauh lebih adil dibanding kapal kerajaan."
+      },
+      {
+        "title": "Blackbeard dan Teater Ketakutan",
+        "text": "Edward Teach atau Blackbeard memahami bahwa reputasi lebih tajam daripada meriam. Dengan sumbu meriam berasap terselip di bawah topi dan janggut panjang hitam, ia sering membuat kapal dagang menyerah tanpa harus melepaskan satu pun tembakan."
+      },
+      {
+        "title": "Sam Bellamy sang Pangeran Bajak Laut",
+        "text": "Berbeda dari stereotip perompak kejam, Black Sam Bellamy memandang dirinya sebagai pejuang kelas bawah melawan para pedagang kaya. Kapalnya Whydah yang sarat harta karun akhirnya karam dalam badai dahsyat di pesisir Cape Cod."
+      },
+      {
+        "title": "Demokrasi di Atas Geladak",
+        "text": "Di banyak kapal perompak, kapten dipilih langsung oleh kru dan dapat diturunkan kapan saja kecuali di tengah pertempuran. Bahkan pelaut yang terluka mendapat kompensasi koin tetap—sebuah sistem jaminan sosial awal di tengah samudra."
+      },
+      {
+        "title": "Kedatangan Gubernur Woodes Rogers",
+        "text": "Kerajaan Inggris akhirnya mengirim mantan privateer Woodes Rogers ke Nassau pada 1718 membawa surat pengampunan raja sekaligus armada perang. Sebagian bajak laut menerima amnesti, sementara yang menolak seperti Vane dan Blackbeard diburu hingga tuntas."
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "title": "Two Years Before the Mast",
+    "author": "Richard Henry Dana Jr.",
+    "year": 1840,
+    "genre": "Memoar Pelayaran",
+    "summary": "Catatan otentik seorang mahasiswa Harvard yang memutuskan bekerja sebagai kelasi biasa di kapal layar niaga menuju California pada tahun 1834.",
+    "chapters": [
+      {
+        "title": "Dari Ruang Kuliah ke Geladak Kapal",
+        "text": "Akibat gangguan penglihatan akibat campak, Richard Henry Dana Jr. meninggalkan bangku Harvard dan mendaftar sebagai pelaut dek di kapal brig Pilgrim. Ia memilih tidur di haluan sempit bersama kelasi biasa, bukan di kabin penumpang."
+      },
+      {
+        "title": "Mengitari Tanjung Horn",
+        "text": "Pelayaran ke selatan membawa mereka menghadapi badai es, layar yang membeku keras seperti papan, dan gelombang raksasa di Tanjung Horn. Dana belajar memanjat tali-temali setinggi puluhan meter dalam gelap gulita sambil berpegangan pada layar basah."
+      },
+      {
+        "title": "Pesisir California Sebelum Demam Emas",
+        "text": "Setibanya di California yang masih dikuasai Meksiko, kapal menyusuri pelabuhan-pelabuhan sunyi seperti Monterey, Santa Barbara, dan San Diego. Dana mendokumentasikan kehidupan masyarakat pesisir dan perdagangan kulit sapi dengan detail jurnalis."
+      },
+      {
+        "title": "Kerja Keras Mengangkut Kulit Kering",
+        "text": "Hari-hari para kelasi diisi tugas melelahkan memanggul tumpukan kulit sapi kering menerjang ombak pantai menuju sekoci. Setiap pergerakan menuntut koordinasi ketat agar muatan tidak rusak terkena air laut."
+      },
+      {
+        "title": "Ketidakadilan Hukum di Laut Lepas",
+        "text": "Dana menyaksikan langsung kesewenang-wenangan kapten yang mencambuk kelasi tanpa pengadilan. Pengalaman getir itu menanamkan tekad dalam dirinya untuk memperjuangkan hak-hak hukum pelaut biasa begitu kembali ke daratan."
+      },
+      {
+        "title": "Pulang ke Boston dan Suara Reformasi",
+        "text": "Setelah dua tahun berlayar melintasi dua samudra, Dana pulang dengan tubuh sehat dan pandangan hidup baru. Buku memoarnya segera menjadi bestseller yang memicu reformasi perlindungan pelaut di Amerika Serikat."
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "title": "Sailing Alone Around the World",
+    "author": "Joshua Slocum",
+    "year": 1900,
+    "genre": "Biografi Penjelajah",
+    "summary": "Kisah inspiratif Kapten Joshua Slocum yang menjadi manusia pertama berlayar mengelilingi bumi seorang diri di atas kapal layar kayu kecil bernama Spray.",
+    "chapters": [
+      {
+        "title": "Membangun Kembali Bangkai Kapal Spray",
+        "text": "Di usia 51 tahun ketika kapal uap menggeser kapal layar tradisional, Joshua Slocum menerima hadiah bangkai perahu tiram tua di padang rumput Massachusetts. Selama tiga belas bulan, ia membangun ulang setiap papan eknya dengan tangan sendiri."
+      },
+      {
+        "title": "Berangkat Sendirian dari Boston",
+        "text": "Pada April 1895, Slocum melepas tali tambat menuju Atlantik seorang diri—tanpa kru, tanpa radio, dan hanya mengandalkan jam kaleng murah serta intuisi pelaut veteran. Setelah menyeberangi Atlantik hingga Gibraltar, ia memutar arah ke Amerika Selatan."
+      },
+      {
+        "title": "Kecerdikan di Selat Magellan",
+        "text": "Di perairan dingin ujung Amerika Selatan, Spray diterjang badai berulang kali dan sempat terancam perampok lokal. Slocum menebar paku payung di geladak sebelum tidur, sehingga penyusup yang naik di malam hari langsung lari ketakutan."
+      },
+      {
+        "title": "Keseimbangan Sempurna di Pasifik",
+        "text": "Di tengah Samudra Pasifik yang luas, Slocum menyetel layar Spray begitu seimbang hingga perahu mampu melaju lurus berhari-hari tanpa perlu dipegang kemudinya. Ia memanfaatkan waktu luang untuk membaca buku-buku klasik di kabin kecilnya."
+      },
+      {
+        "title": "Sambutan Hangat di Samoa dan Australia",
+        "text": "Setiap pelabuhan yang disinggahinya di Polinesia, Australia, dan Afrika Selatan menyambutnya bagai legenda hidup. Di Samoa, ia bahkan bertukar cerita dengan keluarga mendiang Robert Louis Stevenson, pengarang Treasure Island."
+      },
+      {
+        "title": "Menuntaskan 46.000 Mil Laut",
+        "text": "Setelah lebih dari tiga tahun melintasi tiga samudra, Spray kembali memasuki pelabuhan Newport pada Juni 1898. Slocum membuktikan bahwa ketenangan, persiapan matang, dan cinta pada laut mampu menaklukkan batas yang dianggap mustahil."
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "title": "Under the Black Flag",
+    "author": "David Cordingly",
+    "year": 1995,
+    "genre": "Sejarah Maritim",
+    "summary": "Kajian sejarah tajam yang memisahkan fakta nyata dari mitos Hollywood tentang kehidupan, kapal, persenjataan, dan akhir hidup para bajak laut sejati.",
+    "chapters": [
+      {
+        "title": "Lahirnya Citra Bajak Laut Modern",
+        "text": "Sebagian besar bayangan kita tentang bajak laut—kaki kayu, peta bertanda X, dan berjalan di atas papan—sebenarnya dibentuk oleh novel abad ke-19 dan film klasik. David Cordingly membuka arsip pengadilan lama untuk memperlihatkan wajah aslinya."
+      },
+      {
+        "title": "Mengapa Sloop Lebih Disukai daripada Galiung",
+        "text": "Bajak laut sejati jarang memakai kapal perang raksasa yang lambat dan butuh ratusan kru. Mereka lebih memilih sloop ramping bertiang satu yang lincah, mampu menyusup ke perairan dangkal, dan cepat mengejar kapal dagang."
+      },
+      {
+        "title": "Jolly Roger: Bendera Psikologis",
+        "text": "Bendera tengkorak bukan sekadar hiasan menyeramkan, melainkan sinyal komunikasi cepat di laut. Bendera hitam berarti nyawa awak akan diampuni jika menyerah segera; bendera merah menandakan pertempuran tanpa ampun."
+      },
+      {
+        "title": "Anne Bonny dan Mary Read",
+        "text": "Di dunia maritim yang didominasi pria, kisah dua perompak perempuan legendaris di kapal Calico Jack menggemparkan persidangan Jamaika. Keduanya bertempur di garis depan dengan pistol dan parang hingga detik penangkapan terakhir."
+      },
+      {
+        "title": "Harta Karun yang Sebenarnya",
+        "text": "Alih-alih peti penuh permata berkilau yang dikubur di pulau sepi, rampasan utama bajak laut adalah gula, kain sutra, kayu gelondongan, rempah, obat-obatan, serta alat kapal yang langsung dijual atau dipakai untuk bertahan hidup."
+      },
+      {
+        "title": "Runtuhnya Era Bendera Hitam",
+        "text": "Patroli angkatan laut modern, jaringan pengadilan kolonial, dan hilangnya pelabuhan perlindungan mengakhiri kejayaan bajak laut Karibia sekitar tahun 1730. Namun daya tarik kebebasan mereka tetap hidup dalam imajinasi maritim hingga kini."
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "title": "1421: The Year China Discovered America",
+    "author": "Gavin Menzies",
+    "year": 2002,
+    "genre": "Sejarah Eksplorasi",
+    "summary": "Eksplorasi kontroversial dan memikat tentang armada kapal harta raksasa Laksamana Zheng He dari Dinasti Ming yang mengarungi Samudra Hindia dan lautan dunia.",
+    "chapters": [
+      {
+        "title": "Armada Kayu Terbesar Sepanjang Sejarah",
+        "text": "Pada awal abad ke-15, Kaisar Yongle dari Dinasti Ming membangun ratusan kapal jung raksasa dengan sembilan tiang layar dan sekat kedap air. Ukurannya berkali-kali lipat lebih besar dibanding kapal Eropa mana pun di zamannya."
+      },
+      {
+        "title": "Laksamana Zheng He Sang Diplomat Laut",
+        "text": "Di bawah komando Laksamana Zheng He, armada berangkat bukan untuk menjajah, melainkan menjalin diplomasi, perdagangan sutra dan porselen, serta memetakan jalur maritim dari Asia Tenggara hingga pesisir Afrika Timur."
+      },
+      {
+        "title": "Teknologi Navigasi Bintang dan Kompas",
+        "text": "Pelaut Ming memanfaatkan kompas magnetik presisi, papan bintang untuk mengukur lintang, serta pengetahuan mendalam tentang angin muson. Armada mereka bahkan membawa kapal khusus pengangkut air tawar dan kebun sayur terapung."
+      },
+      {
+        "title": "Jejak Peta Kuno dan Hipotesis Samudra",
+        "text": "Gavin Menzies mengkaji peta-peta Eropa awal seperti Peta Piri Reis dan Fra Mauro yang memperlihatkan garis pantai jauh sebelum penjelajah Barat tiba, lalu mengajukan hipotesis berani tentang cabang armada Zheng He yang berlayar lebih jauh."
+      },
+      {
+        "title": "Debat Sejarawan dan Bukti Arkeologi",
+        "text": "Klaim bahwa armada Tiongkok mencapai benua Amerika dan Australia memicu perdebatan sengit di kalangan sejarawan maritim. Terlepas dari kontroversinya, perdebatan ini mengangkat kembali kehebatan teknologi pelayaran Asia abad ke-15."
+      },
+      {
+        "title": "Tutupnya Gerbang Samudra Dinasti Ming",
+        "text": "Setelah wafatnya Kaisar Yongle, perubahan politik dalam negeri membuat Tiongkok membakar catatan ekspedisi dan melarang pembuatan kapal besar. Keputusan itu mengubah arah sejarah maritim dunia dan membuka jalan bagi ekspansi pelayaran Eropa."
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "title": "The Wide Wide Sea",
+    "author": "Hampton Sides",
+    "year": 2024,
+    "genre": "Biografi Penjelajah",
+    "summary": "Potret dramatis pelayaran terakhir Kapten James Cook tahun 1776 mencari Jalur Barat Laut di Pasifik Utara hingga tragedi tak terduga di Teluk Kealakekua, Hawaii.",
+    "chapters": [
+      {
+        "title": "Penjelajah Terbesar Zaman Pencerahan",
+        "text": "Setelah dua ekspedisi gemilang memetakan Pasifik Selatan, Kapten James Cook sebenarnya bisa pensiun dengan tenang. Namun ambisi menemukan jalur laut tersembunyi antara Pasifik dan Atlantik memanggilnya kembali ke atas kapal HMS Resolution."
+      },
+      {
+        "title": "Pulangnya Mai ke Kepulauan Masyarakat",
+        "text": "Pelayaran ketiga ini juga membawa pulang Mai, pemuda Polinesia yang sempat menjadi selebritas di London. Pertemuan antara tradisi pelayaran Polinesia dan ilmu pengetahuan Inggris mewarnai dinamika panjang di sepanjang perjalanan."
+      },
+      {
+        "title": "Perubahan Watak Sang Kapten",
+        "text": "Berbeda dari pelayaran sebelumnya yang terkenal sabar dan terukur, Cook di ekspedisi ketiganya kerap dilanda kelelahan, sakit pencernaan, dan ledakan amarah. Hukuman keras terhadap kru maupun penduduk pulau mulai merusak reputasi diplomatiknya."
+      },
+      {
+        "title": "Menembus Dinding Es Arktik",
+        "text": "Berlayar jauh ke utara melintasi pesisir Alaska dan Selat Bering, kapal Resolution dan Discovery akhirnya terhenti oleh dinding es abadi Kutub Utara. Menyadari jalur tertutup musim dingin, Cook memutar haluan kembali ke selatan menuju Hawaii."
+      },
+      {
+        "title": "Musim Makahiki di Teluk Kealakekua",
+        "text": "Kedatangan Cook di Hawaii bertepatan dengan festival suci Makahiki yang merayakan perdamaian dan kemakmuran. Awalnya disambut penuh penghormatan, ketegangan meningkat drastis saat kapal terpaksa kembali karena tiang layar patah diterjang badai."
+      },
+      {
+        "title": "Fajar Berdarah di Pantai Hawaii",
+        "text": "Pencurian sebuah sekoci kecil memicu keputusan fatal Cook untuk menyandera raja setempat sebagai jaminan. Bentrokan pecah di tepi pantai berbatu pada Februari 1779, mengakhiri hidup salah satu kartografer samudra terbesar dalam sejarah."
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "title": "Dead Wake",
+    "author": "Erik Larson",
+    "year": 2015,
+    "genre": "Sejarah Maritim",
+    "summary": "Rekonstruksi tegang pelayaran terakhir kapal pesiar mewah RMS Lusitania pada Mei 1915 di tengah ancaman kapal selam U-20 dan rahasia intelijen Perang Dunia I.",
+    "chapters": [
+      {
+        "title": "Istana Terapung di Atlantik Utara",
+        "text": "RMS Lusitania adalah kebanggaan teknologi maritim awal abad ke-20: cepat, megah, dan diyakini terlalu kencang untuk dikejar kapal selam mana pun. Pada 1 Mei 1915, hampir dua ribu penumpang berlayar dari New York menuju Liverpool."
+      },
+      {
+        "title": "Peringatan di Surat Kabar Pagi",
+        "text": "Tepat di hari keberangkatan, Kedutaan Jerman memasang peringatan di koran bahwa perairan sekitar Inggris adalah zona perang. Sebagian besar penumpang mengabaikannya karena yakin kapal penumpang sipil tak akan diserang."
+      },
+      {
+        "title": "Pemburu Senyap di Bawah Ombak",
+        "text": "Sementara penumpang menikmati makan malam mewah, Kapten Walther Schwieger mengemudikan kapal selam U-20 menyusuri pantai selatan Irlandia. Persediaan torpedonya menipis, namun perairan berkabut memberi posisi penyergapan sempurna."
+      },
+      {
+        "title": "Kamar Rahasia 40 di London",
+        "text": "Di markas Angkatan Laut Inggris, para pemecah sandi di Room 40 sebenarnya mengetahui pergerakan U-20 secara akurat. Namun demi menjaga kerahasiaan kemampuan penyadapan kode, peringatan rinci tak pernah sepenuhnya sampai kepada Kapten Turner."
+      },
+      {
+        "title": "Delapan Belas Menit yang Mengubah Sejarah",
+        "text": "Pada siang cerah 7 Mei 1915, satu torpedo menghantam lambung kanan Lusitania disusul ledakan kedua yang misterius. Kapal raksasa itu miring tajam dan tenggelam hanya dalam delapan belas menit, menyulitkan peluncuran sebagian besar sekoci."
+      },
+      {
+        "title": "Gelombang Politik Lintas Samudra",
+        "text": "Lebih dari seribu seratus jiwa melayang dalam tragedi itu, termasuk ratusan warga sipil Amerika. Kemarahan publik dunia perlahan menggeser sikap netral Amerika Serikat dan mengubah peta sejarah Perang Dunia I."
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "title": "Life of Pi",
+    "author": "Yann Martel",
+    "year": 2001,
+    "genre": "Petualangan Samudra",
+    "summary": "Kisah bertahan hidup magis dan filosofis remaja India bernama Pi Patel yang terombang-ambing 227 hari di Samudra Pasifik di atas sekoci bersama seekor harimau Bengal.",
+    "chapters": [
+      {
+        "title": "Tumbuh di Kebun Binatang Pondicherry",
+        "text": "Piscine Molitor 'Pi' Patel tumbuh dikelilingi satwa eksotis di kebun binatang milik ayahnya di India. Dari sanalah ia belajar memahami perilaku hewan, wilayah kekuasaan, serta pentingnya rasa hormat terhadap kekuatan alam liar."
+      },
+      {
+        "title": "Tenggelamnya Kapal Kargo Tsimtsum",
+        "text": "Ketika keluarganya pindah ke Kanada membawa sebagian koleksi satwa menaiki kapal kargo Jepang, badai malam menenggelamkan kapal di tengah Pasifik. Pi terlempar ke atas sekoci penyelamat tanpa mengetahui nasib orang tuanya."
+      },
+      {
+        "title": "Penumpang Tak Terduga: Richard Parker",
+        "text": "Di bawah terpal sekoci, bersembunyi seekor harimau Bengal seberat 200 kilogram bernama Richard Parker. Untuk bertahan hidup, Pi membangun rakit kecil yang diikat ke sekoci sambil memanfaatkan peluit dan rutinitas memberi makan guna menetapkan batas teritori."
+      },
+      {
+        "title": "Seni Bertahan Hidup di Tengah Samudra",
+        "text": "Pi belajar menampung air hujan dengan alat penyuling surya, memancing ikan terbang dan penyu laut, serta menjaga kewarasan lewat doa dan catatan harian. Kehadiran Richard Parker justru memaksanya tetap waspada dan tidak menyerah pada putus asa."
+      },
+      {
+        "title": "Pulau Alga dan Ujian Iman",
+        "text": "Setelah berbulan-bulan mengarungi samudra tanpa ujung, sekoci mencapai pulau terapung hijau penuh meerkat dan air tawar. Namun saat menyadari pulau itu bersifat karnivora di malam hari, Pi memilih kembali ke laut terbuka demi keselamatan sejati."
+      },
+      {
+        "title": "Pantai Meksiko dan Dua Versi Kisah",
+        "text": "Setelah 227 hari, sekoci terdampar di pantai Meksiko dan Richard Parker menghilang ke hutan tanpa menoleh. Ketika penyelidik asuransi meragukan ceritanya, Pi menawarkan versi kedua yang kelam—menyerahkan pilihan kisah mana yang lebih baik kepada pendengarnya."
+      }
+    ]
+  }
+]
