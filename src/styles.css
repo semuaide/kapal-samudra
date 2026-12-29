@@ -738,14 +738,17 @@ button {
 .vault-grid {
   padding: 12px 14px 16px;
   overflow-y: auto;
+  overflow-x: hidden;
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 10px;
 }
 
 .book-card {
   display: flex;
   flex-direction: column;
+  min-width: 0;
+  width: 100%;
   text-align: left;
   background: rgba(255, 255, 255, 0.05);
   border: 1px solid rgba(255, 246, 224, 0.14);
@@ -801,6 +804,10 @@ button {
 
 .cover-cap {
   margin-top: 6px;
+  min-width: 0;
+  max-width: 100%;
+  width: 100%;
+  overflow-wrap: anywhere;
 }
 
 .cover-cap b {
@@ -817,10 +824,10 @@ button {
   display: block;
   margin-top: 2px;
   font-size: 9.5px;
+  line-height: 1.3;
   color: rgba(255, 246, 224, 0.62);
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
+  white-space: normal;
+  overflow-wrap: anywhere;
 }
 
 /* Book Reader Modal */
@@ -958,4 +965,45 @@ button {
   font-size: 13px;
   line-height: 1.62;
   color: rgba(255, 246, 224, 0.92);
+}
+
+@media (max-width: 320px) {
+  .vault-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.result-card h2 {
+  text-wrap: balance;
+  overflow-wrap: break-word;
+}
+
+.result-card .result-title-loss {
+  font-size: clamp(18px, 5.5vw, 24px);
+  line-height: 1.2;
+}
+
+.result-actions {
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+}
+
+.result-actions button {
+  min-width: 0;
+  padding: 12px 6px;
+  font-size: 12px;
+  letter-spacing: 0;
+  line-height: 1.25;
+  white-space: nowrap;
+}
+
+@media (max-width: 340px) {
+  .result-actions {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (min-width: 437px) {
+  .result-card .result-title-loss {
+    font-size: 21px;
+  }
 }

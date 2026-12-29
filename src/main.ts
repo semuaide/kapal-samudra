@@ -154,7 +154,7 @@ function renderScreen(): void {
       `<div class="modal-backdrop">`,
       `  <div class="result-card">`,
       `    <div class="result-badge ${isWin ? "win" : "loss"}">${isWin ? "🏆 Kemenangan Maritim" : "🧭 Buku Hiburan Pelaut"}</div>`,
-      `    <h2>${isWin ? "Samudra Ditaklukkan!" : "Kapal Karam di Gelombang " + summary.wave}</h2>`,
+      `    <h2${isWin ? "" : ' class="result-title-loss"'}>${isWin ? "Samudra Ditaklukkan!" : "Kapal Karam di Gelombang&nbsp;" + summary.wave}</h2>`,
       `    <p class="result-sub">${isWin ? "Armada Laksamana Terkutuk telah karam! Satu buku penjelajahan maritim baru terbuka untuk pustakamu." : "Badai kali ini terlalu ganas, namun 1 buku sinopsis hiburan tetap terbuka untuk menemani pelayaranmu berikutnya."}</p>`,
       `    <div class="result-grid">`,
       `      <div class="result-stat"><small>Skor Emas</small><b>${summary.score}</b></div>`,
